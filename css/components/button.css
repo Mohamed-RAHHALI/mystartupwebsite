@@ -1,0 +1,19 @@
+/* Button component */
+.btn-blue {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  text-decoration: none;
+  background-color: #5e72e4;
+  color: white;
+}
+
+.btn-blue:hover {
+  background-color: #4c63d2;
+}

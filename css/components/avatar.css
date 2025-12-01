@@ -1,0 +1,17 @@
+/* Avatar component - profile pictures */
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-lg {
+  width: 100px;
+  height: 100px;
+}
+
+.avatar-sm {
+  width: 40px;
+  height: 40px;
+}
